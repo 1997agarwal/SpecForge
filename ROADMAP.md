@@ -5,7 +5,7 @@ Living execution status of SpecForge development milestones.
 ## Phase 1: Core Foundation & Ingestion Engine (Completed)
 - [x] Standalone repository initialization with MIT license
 - [x] 4-File Parity governance standard (`AGENTS.md`, `CLAUDE.md`, `ROADMAP.md`, `CONTRIBUTING.md`)
-- [x] Zero-config SQLite database schema (`better-sqlite3`)
+- [x] Zero-config local database (JSON file store, `specforge-db.json`)
 - [x] Multi-agent pipeline interfaces & Zod validation contracts
 - [x] Dual-pane Discovery Studio UI layout (React 18 + Tailwind CSS)
 

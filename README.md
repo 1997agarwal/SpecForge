@@ -146,7 +146,7 @@ SpecForge/
 │   │   ├── architectAgent.ts    # Agent 2: Technical Specs
 │   │   └── storyGenerator.ts    # Agent 3: Gherkin Stories
 │   ├── db/
-│   │   ├── database.ts       # better-sqlite3 database instance
+│   │   ├── database.ts       # JSON file database (specforge-db.json)
 │   │   └── schema.ts         # Relational database schema
 │   └── services/
 │       ├── linearSync.ts     # Linear GraphQL API sync

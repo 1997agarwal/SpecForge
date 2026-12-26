@@ -11,6 +11,6 @@
 
 ## Code Style Guidelines
 - **Language:** TypeScript across server and client.
-- **Backend:** Node.js, Express, better-sqlite3, Zod for JSON schema validation.
+- **Backend:** Node.js, Express, JSON file store (`specforge-db.json`), Zod for JSON schema validation.
 - **Frontend:** React 18, Tailwind CSS, Lucide icons, Vite.
 - **Formatting:** Clean functional components, explicit TypeScript interfaces for all agent inputs and outputs.
