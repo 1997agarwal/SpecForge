@@ -162,6 +162,7 @@ sequenceDiagram
       badge: 'Custom Call / Ingested',
       icon: 'Upload',
       callTitle: `Discovery Call: ${parsedCompany} (${parsedName})`,
+      sprintTitle: `${parsedCompany} Onboarding Sprint`,
       customer: {
         name: parsedName,
         initials: parsedName.split(' ').map((n) => n[0]).join('').slice(0, 2).toUpperCase() || 'CU',
