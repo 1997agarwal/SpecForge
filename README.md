@@ -14,6 +14,10 @@
   <a href="SPECIFICATION.md"><img src="https://img.shields.io/badge/PRD_Spec-Complete_v0.1-purple.svg" alt="PRD Spec"></a>
 </p>
 
+<p align="center">
+  <img src="./docs/screenshots/preview.png" alt="SpecForge live Discovery Studio preview" width="880" />
+</p>
+
 ---
 
 ## ⚡ What is SpecForge?
